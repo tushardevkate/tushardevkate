@@ -40,7 +40,7 @@
 ## 💻 Top Languages
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tushardevkate&layout=compact&theme=dark" width="48%"/>
 </p>
 
 ---
