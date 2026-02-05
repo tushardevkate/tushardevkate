@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Tushar</h1>
 <h3 align="center">DevOps Engineer | Automation Enthusiast | Database Deployment Specialist</h3>
-# 💫 About Me:
+## 💫 About Me:
 🔧 DevOps Engineer focused on automation & reliability<br>🛠 Creator of internal tools like utils_AutoMail & sqlinstall<br>☁️ Working with Azure DevOps & Windows Servers<br>🗄 Strong in Oracle SQL / PL-SQL deployments<br>📦 Automating CI/CD pipelines & infra tasks<br>🌱 Currently learning: Python, Terraform, Kubernetes
 
 
@@ -14,8 +14,6 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=tushardevkate&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=tushardevkate&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=tushardevkate&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
